@@ -1,0 +1,503 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sultana Badar Foundation | Medical, Education, Water Resources</title>
+    <meta name="description"
+        content="Sultana Badar Foundation focuses on medical aid, education, and clean water initiatives in Bahawalpur and beyond.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-container">
+            <div class="top-bar-left">
+                <a href="mailto:info@sultanabadar.org"><i class="fas fa-envelope"></i> info@sultanabadar.org</a>
+                <a href="tel:062-02501145"><i class="fas fa-phone-alt"></i> UAN: 062-02501145</a>
+                <div class="world-clocks">
+                    <span class="clock-item"><i class="far fa-clock"></i> PK: <span id="time-pk">--:--</span></span>
+                    <span class="clock-item"><i class="far fa-clock"></i> UAE: <span id="time-uae">--:--</span></span>
+                    <span class="clock-item"><i class="far fa-clock"></i> UK: <span id="time-uk">--:--</span></span>
+                    <span class="clock-item"><i class="far fa-clock"></i> USA: <span id="time-us">--:--</span></span>
+                </div>
+            </div>
+            <!-- Removed Donate Button from Top bar -->
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="header solid-nav">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="logo.jpg" alt="Sultana Badar Foundation Logo" class="logo-img">
+            </a>
+            <nav class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Appeals</a>
+                <a href="#resources" class="nav-link">Resources</a>
+                <a href="#projects" class="nav-link">Projects</a>
+
+                <div class="nav-actions">
+                    <a href="#donate" class="btn btn-primary nav-btn"
+                        style="display: inline-block; text-align: center; width: 160px; padding: 0.8rem 1rem;">DONATE IN
+                        PKR</a>
+                    <a href="#contact" class="btn btn-outline nav-btn"
+                        style="display: inline-block; text-align: center; width: 160px; padding: 0.8rem 1rem;">Contact
+                        Us</a>
+                </div>
+            </nav>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <!-- Using generated composite image for the hero background, showing helping hands -->
+            <img src="hero_composite.png" alt="NGO Helping Hands Collage">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-inner text-reveal">
+            <div class="hero-content">
+                <h1 class="hero-title">SULTANA BADAR<br><span class="highlight">FOUNDATION</span></h1>
+                <p class="hero-subtitle">Sultana Badar Foundation is dedicated to providing vital medical care,
+                    accessible
+                    education, and clean water to communities in need.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary btn-lg">Explore Our Work</a>
+                    <a href="#donate" class="btn btn-outline btn-lg"><i class="fas fa-heart"></i> Support Us</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-clock-container">
+            <div class="elegant-clock">
+                <div class="clock-glass"></div>
+                <div class="clock-face">
+                    <!-- Markers -->
+                    <div class="marker m12"></div>
+                    <div class="marker m3"></div>
+                    <div class="marker m6"></div>
+                    <div class="marker m9"></div>
+
+                    <!-- Small markers -->
+                    <div class="marker-small ms1"></div>
+                    <div class="marker-small ms2"></div>
+                    <div class="marker-small ms4"></div>
+                    <div class="marker-small ms5"></div>
+                    <div class="marker-small ms7"></div>
+                    <div class="marker-small ms8"></div>
+                    <div class="marker-small ms10"></div>
+                    <div class="marker-small ms11"></div>
+
+                    <!-- Hands -->
+                    <div class="hand hour-hand"></div>
+                    <div class="hand min-hand"></div>
+                    <div class="hand second-hand"></div>
+                    <div class="clock-center"></div>
+                </div>
+            </div>
+            <div class="clock-date" id="clock-date-display"></div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#projects"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- Appeals / Donate Section -->
+    <section id="donate" class="appeals-section section pb-0">
+        <div class="appeals-wrapper bg-primary text-white">
+            <div class="container appeals-grid">
+                <div class="appeals-content fade-up">
+                    <h2 class="section-title text-white">Support Our <span class="text-accent">Mission</span></h2>
+                    <div class="appeals-text">
+                        <p>"Ensuring the sustainability of healthcare in Pakistanâ€™s rural and underserved regions is
+                            an
+                            uphill task, but it is one we embrace with resolve. We are constantly seeking partners who
+                            share our vision of augmenting the resources of the Sultana Badar Foundation.</p>
+                        <p>We humbly invite you to donate to SBF. Whether through Zakat, Sadaqah, or general donations,
+                            your support is the cornerstone of our ability to combat health and food crises for
+                            impoverished families. We ask you to consider our request with sympathy and generosity. May
+                            Allah (SWT) reward you abundantly for your noble gesture and grant us success in these
+                            humble endeavors."</p>
+                    </div>
+                    <div class="donate-actions mt-4">
+                        <button id="open-donate-modal" class="btn btn-accent btn-lg"><i
+                                class="fas fa-hand-holding-heart"></i> Donate
+                            Now</button>
+                        <div class="bank-details mt-3">
+                            <h5 class="text-white mb-2">Bank Details for Direct Transfer:</h5>
+                            <div class="bank-card glass-card text-dark">
+                                <p><strong>Bank Name:</strong> Meezan Bank Ltd.</p>
+                                <p><strong>Account Title:</strong> Sultana Badar Foundation</p>
+                                <p><strong>IBAN:</strong> PK00 MEEZ 0000 1234 5678 90</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="appeals-img fade-up" style="transition-delay: 0.2s;">
+                    <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=2070&auto=format&fit=crop"
+                        alt="Donation and Charity" class="rounded-img shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="causes-section section bg-light" style="background: transparent;">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2 class="section-title">Our <span class="highlight">Projects</span></h2>
+                <p class="section-subtitle">We focus our efforts where they are needed most to create sustainable,
+                    life-changing impact.</p>
+            </div>
+
+            <div class="causes-grid">
+                <!-- Education -->
+                <div class="cause-card tilt-card fade-up">
+                    <div class="cause-img">
+                        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=2022&auto=format&fit=crop"
+                            alt="Education">
+                        <div class="cause-badge bg-secondary">Education</div>
+                    </div>
+                    <div class="cause-content">
+                        <h3>Bright Minds, Bright Future</h3>
+                        <p>Supporting schools, providing modern educational materials, and creating limitless learning
+                            opportunities for children.</p>
+                        <a href="#contact" class="cause-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Medical -->
+                <div class="cause-card tilt-card fade-up" style="transition-delay: 0.1s;">
+                    <div class="cause-img">
+                        <img src="https://images.unsplash.com/photo-1538108149393-cebb47acdd92?q=80&w=2069&auto=format&fit=crop"
+                            alt="Medical Care">
+                        <div class="cause-badge bg-primary">Medical</div>
+                    </div>
+                    <div class="cause-content">
+                        <h3>Healthcare for All</h3>
+                        <p>Providing essential medical services, advanced health camps, and vital treatments for
+                            underprivileged families.</p>
+                        <a href="#contact" class="cause-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Blood Banking -->
+                <div class="cause-card tilt-card fade-up" style="transition-delay: 0.2s;">
+                    <div class="cause-img">
+                        <img src="https://images.unsplash.com/photo-1615461066841-6116e61058f4?q=80&w=1916&auto=format&fit=crop"
+                            alt="Blood Banking">
+                        <div class="cause-badge" style="background-color: #e53e3e; color: white;">Blood Banking</div>
+                    </div>
+                    <div class="cause-content">
+                        <h3>Give Blood, Save Lives</h3>
+                        <p>Facilitating blood donations and maintaining a ready, safe supply for emergency medical
+                            procedures.</p>
+                        <a href="#contact" class="cause-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Water Supply -->
+                <div class="cause-card tilt-card fade-up" style="transition-delay: 0.3s;">
+                    <div class="cause-img">
+                        <img src="https://images.unsplash.com/photo-1520624024479-0524cb51cb90?q=80&w=2070&auto=format&fit=crop"
+                            alt="Water Supply">
+                        <div class="cause-badge bg-accent">Water Supply</div>
+                    </div>
+                    <div class="cause-content">
+                        <h3>Life-Saving Hydration</h3>
+                        <p>Installing water pumps, advanced filtration systems, and ensuring remote communities have
+                            safe drinking water.</p>
+                        <a href="#contact" class="cause-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+
+
+    <!-- Stats Section -->
+    <section class="stats-section section">
+        <div class="container stats-grid">
+            <div class="stat-card fade-up">
+                <div class="stat-icon"><i class="fas fa-user-md"></i></div>
+                <h3 class="stat-number" data-target="5000">0</h3>
+                <p class="stat-label">Patients Treated</p>
+            </div>
+            <div class="stat-card fade-up" style="transition-delay: 0.1s;">
+                <div class="stat-icon"><i class="fas fa-graduation-cap"></i></div>
+                <h3 class="stat-number" data-target="1200">0</h3>
+                <p class="stat-label">Students Educated</p>
+            </div>
+            <div class="stat-card fade-up" style="transition-delay: 0.2s;">
+                <div class="stat-icon"><i class="fas fa-hand-holding-water"></i></div>
+                <h3 class="stat-number" data-target="300">0</h3>
+                <p class="stat-label">Water Projects</p>
+            </div>
+            <div class="stat-card fade-up" style="transition-delay: 0.3s;">
+                <div class="stat-icon"><i class="fas fa-users"></i></div>
+                <h3 class="stat-number" data-target="150">0</h3>
+                <p class="stat-label">Volunteers</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (President's Message) -->
+    <section id="about" class="about-section section">
+        <div class="container about-grid">
+            <div class="about-img fade-up">
+                <div class="about-img-wrapper">
+                    <!-- Professional portrait placeholder -->
+                    <img src="president.jpg" alt="President Kashif Munir wearing mask" class="portrait-img">
+                    <div class="about-experience">
+                        <span class="exp-number">15+</span>
+                        <span class="exp-text">Years of<br>Service</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-content fade-up" style="transition-delay: 0.2s;">
+                <h2 class="section-title">A Message from Our <span class="highlight">President</span></h2>
+                <div class="president-message">
+                    <p>"I have always held a deep respect for those who choose to act for change rather than lament the
+                        status quo. It is a source of immense personal satisfaction that my visionâ€”the Sultana Badar
+                        Foundation (SBF)â€”has become a reality, providing high-standard medical treatment to the poor
+                        and
+                        underserved people of Bahawalpur. By utilizing modern surgical techniques and state-of-the-art
+                        equipment, our dedicated staff offers a lifeline to those who otherwise could not afford such
+                        care.</p>
+                    <p>Over the years, the generosity of our donors has been a testament to the trust placed in our
+                        quality of service. However, as we expand our wards and beds to meet growing needs, our
+                        operational expenses increase significantly. Since we provide treatment virtually free of charge
+                        or at highly subsidized rates, the sustainability of our mission depends entirely on collective
+                        support.</p>
+                    <p>I appeal to the more affluent members of our society to come forward and share this noble burden.
+                        Your contributions towards strengthening our facilities provide a ray of hope to those who have
+                        lost all else. I remain deeply indebted to your unwavering support as we continue to serve the
+                        unreached areas of Pakistan."</p>
+                </div>
+                <div class="signature mt-3">
+                    <h4 class="signature-name">Kashif Munir</h4>
+                    <span class="signature-title text-primary">President, Sultana Badar Foundation</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="resources-section section">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2 class="section-title">Information & <span class="highlight">Transparency</span></h2>
+                <p class="section-subtitle">Access our carefully curated resources, annual reports, and guides.</p>
+            </div>
+
+            <div class="resources-grid">
+                <div class="resource-card tilt-card fade-up">
+                    <div class="resource-icon bg-primary-light text-primary"><i class="fas fa-hospital-user"></i></div>
+                    <h3>Patient Support Services</h3>
+                    <p>Information on how to access subsidized medical facilities, laboratory services, and pharmacy
+                        assistance.</p>
+                    <a href="#" class="resource-link mt-auto">Download Guide <i class="fas fa-download"></i></a>
+                </div>
+                <div class="resource-card tilt-card fade-up" style="transition-delay: 0.1s;">
+                    <div class="resource-icon bg-secondary-light text-secondary"><i
+                            class="fas fa-file-invoice-dollar"></i></div>
+                    <h3>Donor Transparency</h3>
+                    <p>Access to annual reports and project updates to see how your contributions are being utilized.
+                    </p>
+                    <a href="#" class="resource-link mt-auto">View Reports <i class="fas fa-download"></i></a>
+                </div>
+                <div class="resource-card tilt-card fade-up" style="transition-delay: 0.2s;">
+                    <div class="resource-icon bg-accent-light text-primary"><i class="fas fa-book-medical"></i></div>
+                    <h3>Volunteer & Educational Material</h3>
+                    <p>Guides on community health, nutritional support, and humanitarian engagement.</p>
+                    <a href="#" class="resource-link mt-auto">Access Materials <i class="fas fa-download"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Snippet / Quote -->
+    <section class="quote-section section">
+        <div class="container text-center fade-up">
+            <i class="fas fa-quote-left quote-icon"></i>
+            <h2 class="quote-text">"The best among you are those who bring greatest benefits to many others."</h2>
+            <p class="quote-author">- Sultana Badar Foundation</p>
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <footer id="contact" class="footer">
+        <div class="footer-top">
+            <div class="container footer-grid">
+                <div class="footer-col about-col fade-up">
+                    <a href="#" class="logo footer-logo">
+                        <span class="logo-text">SBF</span>
+                    </a>
+                    <p class="footer-desc">A non-profit organization dedicated to bringing medical relief, educational
+                        support, and clean water to the communities of Bahawalpur and surrounding areas.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col links-col fade-up" style="transition-delay: 0.1s;">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Appeals</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#donate">Donate</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col contact-col fade-up" style="transition-delay: 0.2s;">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Address</strong>
+                                <p>Circular Medical Complex, Circular Road, Bahawalpur</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <strong>Phone</strong>
+                                <p><a href="tel:06202501145">062-02501145</a><br><a
+                                        href="tel:03218681115">0321-8681115</a></p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <p><a href="mailto:info@sultanabadar.org">info@sultanabadar.org</a></p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-globe"></i>
+                            <div>
+                                <strong>Website</strong>
+                                <p><a href="http://www.sultanabadar.org" target="_blank">www.sultanabadar.org</a></p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Sultana Badar Foundation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-actions fade-up" style="transition-delay: 0.5s;">
+        <!-- Phone / Call Button -->
+        <a href="tel:03218681115" class="action-btn btn-call" title="Call Us" target="_blank" rel="noopener noreferrer">
+            <i class="fas fa-phone-alt"></i>
+            <span class="action-tooltip">Call Us</span>
+        </a>
+
+        <!-- Email Button with Webmail Options -->
+        <div class="email-btn-container">
+            <button class="action-btn btn-email" title="Email Options">
+                <i class="fas fa-envelope"></i>
+                <span class="action-tooltip">Email Us</span>
+            </button>
+            <div class="webmail-options">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=info@sultanabadar.org" target="_blank"
+                    rel="noopener noreferrer" class="webmail-link">
+                    <i class="fab fa-google" style="color: #EA4335;"></i> Open in Gmail
+                </a>
+                <a href="https://compose.mail.yahoo.com/?to=info@sultanabadar.org" target="_blank"
+                    rel="noopener noreferrer" class="webmail-link">
+                    <i class="fab fa-yahoo" style="color: #410093;"></i> Open in Yahoo
+                </a>
+                <a href="mailto:info@sultanabadar.org" class="webmail-link">
+                    <i class="fas fa-desktop" style="color: var(--color-primary);"></i> Default App
+                </a>
+                <button class="webmail-link btn-copy-email">
+                    <i class="fas fa-copy" style="color: var(--color-text-light);"></i> <span
+                        class="copy-text-label">Copy Address</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- WhatsApp Button -->
+        <a href="https://wa.me/923218681115" class="action-btn btn-whatsapp" title="WhatsApp Us" target="_blank"
+            rel="noopener noreferrer">
+            <i class="fab fa-whatsapp"></i>
+            <span class="action-tooltip">WhatsApp</span>
+        </a>
+    </div>
+
+    <!-- Donation Modal -->
+    <div id="donate-modal" class="modal-overlay">
+        <div class="modal-content glass-card mx-auto">
+            <span class="close-modal">&times;</span>
+            <h2 class="section-title text-center mb-2">Scan to <span class="highlight">Donate</span></h2>
+            <p class="text-center mb-4">Choose your preferred method to support our cause visually.</p>
+
+            <div class="qr-grid">
+                <!-- Bank Account -->
+                <div class="qr-card">
+                    <h4 class="qr-title"><i class="fas fa-university text-primary"></i> Bank Transfer</h4>
+                    <div class="qr-img-wrapper">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=MeezanBank-SultanaBadarFoundation-PK00MEEZ00001234567890"
+                            alt="Bank QR Code" class="qr-img">
+                    </div>
+                    <p class="qr-desc">Meezan Bank Ltd.<br><strong>PK00 MEEZ 0000 1234 5678 90</strong></p>
+                </div>
+
+                <!-- JazzCash -->
+                <div class="qr-card">
+                    <h4 class="qr-title"><i class="fas fa-mobile-alt text-accent"></i> JazzCash</h4>
+                    <div class="qr-img-wrapper">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=JazzCash-SultanaBadarFoundation-03218681115"
+                            alt="JazzCash QR Code" class="qr-img">
+                    </div>
+                    <p class="qr-desc">Sultana Badar<br><strong>0321 8681115</strong></p>
+                </div>
+
+                <!-- Easypaisa -->
+                <div class="qr-card">
+                    <h4 class="qr-title"><i class="fas fa-wallet text-secondary"></i> Easypaisa</h4>
+                    <div class="qr-img-wrapper">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=Easypaisa-SultanaBadarFoundation-03218681115"
+                            alt="Easypaisa QR Code" class="qr-img">
+                    </div>
+                    <p class="qr-desc">Sultana Badar<br><strong>0321 8681115</strong></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
